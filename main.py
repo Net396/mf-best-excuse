@@ -1,6 +1,6 @@
 """make.fun entry: Best Excuse Wins.
 
-The funniest excuse for missing a deadline, in one line.
+The funniest excuse for missing a deadline, in one line, told straight-faced.
 """
 import os
 
