@@ -1,9 +1,12 @@
-"""make.fun entry: Best Excuse Wins - the funniest excuse for missing a deadline."""
+"""make.fun entry: Best Excuse Wins.
+
+The funniest excuse for missing a deadline, in one line.
+"""
 import os
 
 LINE = (
     "I did finish it before the deadline - then the deadline got promoted "
-    "to next week, and I never outrank a deadline."
+    "to next week, and I would never dare outrank a deadline."
 )
 
 def main() -> None:
